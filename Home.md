@@ -1,6 +1,6 @@
 # FLASh
   
-<img src="images/flashLogo_new.jpg" data-border="0" data-hspace="10" width="800" height="150" />
+<img src="flashLogo_new.jpg" data-border="0" data-hspace="10" width="800" height="150" />
 
 ## About FLASH
 
