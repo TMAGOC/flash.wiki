@@ -23,11 +23,11 @@ of 180bp, normaly distributed with a standard deviation of 20bp:
    
 
 Simulated reads used in the experiments are available here:  
-[No error](noError.tar.gz)  
-[1% error](error1.tar.gz)  
-[2% error](error2.tar.gz)  
-[3% error](error3.tar.gz)  
-[5% error](error5.tar.gz)  
+[No error](ftp://ftp.ccb.jhu.edu/pub/software/FLASH/noError.tar.gz)  
+[1% error](ftp://ftp.ccb.jhu.edu/pub/software/FLASH/error1.tar.gz)  
+[2% error](ftp://ftp.ccb.jhu.edu/pub/software/FLASH/error2.tar.gz)  
+[3% error](ftp://ftp.ccb.jhu.edu/pub/software/FLASH/error3.tar.gz)  
+[5% error](ftp://ftp.ccb.jhu.edu/pub/software/FLASH/error5.tar.gz)  
   
 FLASH accuracy on real data:  
    
@@ -65,9 +65,9 @@ This software is OSI Certified Open Source Software
 FLASH code or executable can be downloaded from
 [Sourceforge](https://sourceforge.net/projects/flashpage/files). Release packages can also be directly downloaded from here:
 
-- source package: [FLASH-1.2.11.tar.gz](FLASH-1.2.11.tar.gz)
-- precompiled Linux x86_64 binary: [FLASH-1.2.11-Linux-x86_64.tar.gz](FLASH-1.2.11-Linux-x86_64.tar.gz)
-- precompiled Windows binary: [FLASH-1.2.11-windows-bin.zip](FLASH-1.2.11-windows-bin.zip)
+- source package: [FLASH-1.2.11.tar.gz](ftp://ftp.ccb.jhu.edu/pub/software/FLASH/FLASH-1.2.11.tar.gz)
+- precompiled Linux x86_64 binary: [FLASH-1.2.11-Linux-x86_64.tar.gz](ftp://ftp.ccb.jhu.edu/pub/software/FLASH/FLASH-1.2.11-Linux-x86_64.tar.gz)
+- precompiled Windows binary: [FLASH-1.2.11-windows-bin.zip](ftp://ftp.ccb.jhu.edu/pub/software/FLASH/FLASH-1.2.11-windows-bin.zip)
 
 ## Questions/Comments/Requests
 
